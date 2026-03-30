@@ -1,18 +1,18 @@
 import { createContext, useContext } from "react";
-import { useTasks } from "../hooks/useTask";
+import { useTasks } from "../hooks/useTasks";
 
-const TaskContext = createContext()
+const TaskContext = createContext();
 
 export function TaskProvider({ children }) {
-    const taskData = useTasks()
+  const value = useTasks();
 
-    return (
-        <TaskContext.Provider value={taskData}>
-            {children}
-        </TaskContext.Provider>
-    )
+  return (
+    <TaskContext.Provider value={value}>
+      {children}
+    </TaskContext.Provider>
+  );
 }
 
 export function useTaskContext() {
-    return useContext(TaskContext)
+  return useContext(TaskContext);
 }
