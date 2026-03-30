@@ -1,0 +1,102 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* Fundo */
+body {
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container principal */
+.container {
+  background: #2f2f46;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Área de input */
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+/* Input */
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Botões */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #6c63ff;
+  color: white;
+  transition: 0.2s;
+  margin: 10px;
+}
+
+button:hover {
+  background: #5848e5;
+}
+
+/* Filtros */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+/* Item */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #3a3a5a;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+/* Texto */
+li span {
+  flex: 1;
+}
+
+/* Botão remover */
+li button {
+  background: #ff4d4d;
+}
+
+li button:hover {
+  background: #e63c3c;
+}
